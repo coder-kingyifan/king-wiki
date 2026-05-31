@@ -1,0 +1,100 @@
+{
+  "name": "king-wiki",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "king-wiki",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "electron .",
+    "dev:web": "vite",
+    "clean:release": "node -e \"require('fs').rmSync('release', { recursive: true, force: true })\"",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "electron:build": "npm run clean:release && npm run build && electron-builder"
+  },
+  "dependencies": {
+    "highlight.js": "^11.10.0",
+    "iconv-lite": "^0.6.3",
+    "lucide-react": "^0.460.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-markdown": "^9.0.1",
+    "rehype-highlight": "^7.0.0",
+    "remark-gfm": "^4.0.0",
+    "sql.js": "^1.14.1"
+  },
+  "devDependencies": {
+    "@rollup/rollup-win32-x64-msvc": "^4.60.4",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "concurrently": "^9.1.0",
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.15",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.1",
+    "wait-on": "^8.0.1"
+  },
+  "build": {
+    "appId": "com.kingwiki.app",
+    "productName": "king-wiki",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "resources/**/*",
+      "node_modules/sql.js/**/*",
+      "node_modules/iconv-lite/**/*",
+      "node_modules/safer-buffer/**/*"
+    ],
+    "fileAssociations": [
+      {
+        "ext": [
+          "md",
+          "markdown",
+          "mdown"
+        ],
+        "name": "Markdown Document",
+        "description": "Markdown 文档",
+        "role": "Editor",
+        "icon": "resources/icon.ico"
+      }
+    ],
+    "mac": {
+      "target": "dmg",
+      "icon": "resources/icon.png"
+    },
+    "win": {
+      "target": "nsis",
+      "executableName": "king-wiki",
+      "icon": "resources/icon.ico",
+      "signAndEditExecutable": false
+    },
+    "linux": {
+      "target": "AppImage",
+      "icon": "resources/icon.png"
+    },
+    "copyright": "Copyright (c) 2026 By kingyifan",
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "selectPerMachineByDefault": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "runAfterFinish": true,
+      "shortcutName": "king-wiki",
+      "include": "build/installer.nsh"
+    },
+    "afterExtract": "build/after-extract.cjs"
+  },
+  "author": "kingyifan",
+  "license": "CC-BY-NC-SA-4.0"
+}

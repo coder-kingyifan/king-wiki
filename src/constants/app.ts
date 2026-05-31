@@ -1,0 +1,10 @@
+export const APP_NAME = 'king-wiki';
+export const APP_SLOGAN = '陪你走过笔尖的岁月';
+export const APP_VERSION = `V${__APP_VERSION__}`;
+export const APP_AUTHOR = 'kingyifan';
+export const APP_LICENSE = 'CC BY-NC-SA 4.0';
+export const APP_REPOSITORY_URL = 'https://github.com/coder-kingyifan/king-wiki';
+export const APP_WECHAT_DONATE_IMAGE = `${import.meta.env.BASE_URL}support/wechatpay.jpg`;
+export const APP_ALIPAY_DONATE_IMAGE = `${import.meta.env.BASE_URL}support/alipay.jpg`;
+export const APP_OFFICIAL_ACCOUNT_IMAGE = `${import.meta.env.BASE_URL}support/gzhqcode.jpg`;
+export const APP_OFFICIAL_ACCOUNT_NAME = '猿码优创';

@@ -1,0 +1,224 @@
+src/components/editor/MarkdownEditor.tsx(49,44): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(49,46): error TS1127: Invalid character.
+src/components/editor/MarkdownEditor.tsx(49,57): error TS1127: Invalid character.
+src/components/editor/MarkdownEditor.tsx(49,59): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(49,61): error TS1127: Invalid character.
+src/components/editor/MarkdownEditor.tsx(49,74): error TS1127: Invalid character.
+src/components/editor/MarkdownEditor.tsx(49,76): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(49,78): error TS1127: Invalid character.
+src/components/editor/MarkdownEditor.tsx(49,83): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(50,3): error TS1005: ':' expected.
+src/components/editor/MarkdownEditor.tsx(51,3): error TS1136: Property assignment expected.
+src/components/editor/MarkdownEditor.tsx(57,47): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(57,50): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(57,60): error TS1005: ':' expected.
+src/components/editor/MarkdownEditor.tsx(57,69): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(57,81): error TS1005: ':' expected.
+src/components/editor/MarkdownEditor.tsx(57,90): error TS1127: Invalid character.
+src/components/editor/MarkdownEditor.tsx(57,92): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(57,99): error TS1127: Invalid character.
+src/components/editor/MarkdownEditor.tsx(57,104): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(58,3): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(61,79): error TS1127: Invalid character.
+src/components/editor/MarkdownEditor.tsx(62,76): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(62,79): error TS1005: ':' expected.
+src/components/editor/MarkdownEditor.tsx(62,81): error TS1127: Invalid character.
+src/components/editor/MarkdownEditor.tsx(64,48): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(64,50): error TS1127: Invalid character.
+src/components/editor/MarkdownEditor.tsx(64,61): error TS1005: ':' expected.
+src/components/editor/MarkdownEditor.tsx(64,67): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(64,100): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(65,3): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(67,90): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(67,97): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(67,101): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(68,3): error TS1005: ':' expected.
+src/components/editor/MarkdownEditor.tsx(69,3): error TS1136: Property assignment expected.
+src/components/editor/MarkdownEditor.tsx(131,26): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(133,68): error TS1005: ':' expected.
+src/components/editor/MarkdownEditor.tsx(133,73): error TS1005: ';' expected.
+src/components/editor/MarkdownEditor.tsx(133,95): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(141,73): error TS1005: ')' expected.
+src/components/editor/MarkdownEditor.tsx(141,74): error TS1127: Invalid character.
+src/components/editor/MarkdownEditor.tsx(141,81): error TS1109: Expression expected.
+src/components/editor/MarkdownEditor.tsx(212,78): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(213,7): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(213,24): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(616,75): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(617,5): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(732,24): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(733,5): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(746,24): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(747,5): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(893,19): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(894,3): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(901,19): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(902,3): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(906,54): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(907,5): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(907,30): error TS1005: ')' expected.
+src/components/editor/MarkdownEditor.tsx(908,19): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(909,3): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(943,54): error TS1005: ':' expected.
+src/components/editor/MarkdownEditor.tsx(943,57): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(943,65): error TS1109: Expression expected.
+src/components/editor/MarkdownEditor.tsx(953,64): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(954,5): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(964,96): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(966,5): error TS1005: ':' expected.
+src/components/editor/MarkdownEditor.tsx(995,123): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(997,40): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(998,11): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1002,16): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1002,20): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1002,21): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1002,28): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1002,37): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1002,38): error TS1127: Invalid character.
+src/components/editor/MarkdownEditor.tsx(1002,44): error TS1127: Invalid character.
+src/components/editor/MarkdownEditor.tsx(1002,48): error TS1127: Invalid character.
+src/components/editor/MarkdownEditor.tsx(1002,53): error TS1127: Invalid character.
+src/components/editor/MarkdownEditor.tsx(1031,25): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1031,31): error TS1005: ':' expected.
+src/components/editor/MarkdownEditor.tsx(1031,49): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1031,58): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1031,59): error TS1127: Invalid character.
+src/components/editor/MarkdownEditor.tsx(1031,68): error TS1127: Invalid character.
+src/components/editor/MarkdownEditor.tsx(1031,71): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1031,91): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1031,98): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1032,7): error TS1135: Argument expression expected.
+src/components/editor/MarkdownEditor.tsx(1032,8): error TS1128: Declaration or statement expected.
+src/components/editor/MarkdownEditor.tsx(1045,26): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1045,27): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1045,35): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1045,52): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1045,53): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1045,59): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1045,71): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1045,72): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1045,80): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1061,12): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1061,13): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1061,30): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1061,37): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1061,39): error TS1127: Invalid character.
+src/components/editor/MarkdownEditor.tsx(1061,44): error TS1127: Invalid character.
+src/components/editor/MarkdownEditor.tsx(1087,27): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(1088,5): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1175,6): error TS17008: JSX element 'div' has no corresponding closing tag.
+src/components/editor/MarkdownEditor.tsx(1177,8): error TS17008: JSX element 'div' has no corresponding closing tag.
+src/components/editor/MarkdownEditor.tsx(1205,15): error TS2657: JSX expressions must have one parent element.
+src/components/editor/MarkdownEditor.tsx(1205,136): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1206,14): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/editor/MarkdownEditor.tsx(1208,96): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1210,7): error TS1005: ')' expected.
+src/components/editor/MarkdownEditor.tsx(1214,33): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1223,141): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1225,254): error TS1127: Invalid character.
+src/components/editor/MarkdownEditor.tsx(1225,269): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1225,300): error TS1127: Invalid character.
+src/components/editor/MarkdownEditor.tsx(1225,307): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/editor/MarkdownEditor.tsx(1225,309): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/editor/MarkdownEditor.tsx(1225,310): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1235,10): error TS17008: JSX element 'button' has no corresponding closing tag.
+src/components/editor/MarkdownEditor.tsx(1235,297): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1251,231): error TS17008: JSX element 'small' has no corresponding closing tag.
+src/components/editor/MarkdownEditor.tsx(1251,254): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1269,32): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1275,143): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1314,38): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1320,143): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1332,44): error TS1003: Identifier expected.
+src/components/editor/MarkdownEditor.tsx(1332,45): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1332,46): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(1336,125): error TS1005: ':' expected.
+src/components/editor/MarkdownEditor.tsx(1336,132): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/editor/MarkdownEditor.tsx(1344,28): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1362,31): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1386,187): error TS1005: ':' expected.
+src/components/editor/MarkdownEditor.tsx(1386,192): error TS1127: Invalid character.
+src/components/editor/MarkdownEditor.tsx(1386,194): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/editor/MarkdownEditor.tsx(1386,195): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1386,269): error TS17002: Expected corresponding JSX closing tag for 'div'.
+src/components/editor/MarkdownEditor.tsx(1390,30): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1395,56): error TS17008: JSX element 'span' has no corresponding closing tag.
+src/components/editor/MarkdownEditor.tsx(1395,71): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1397,56): error TS17008: JSX element 'span' has no corresponding closing tag.
+src/components/editor/MarkdownEditor.tsx(1397,76): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1430,35): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1431,5): error TS1109: Expression expected.
+src/components/editor/MarkdownEditor.tsx(1438,8): error TS17008: JSX element 'div' has no corresponding closing tag.
+src/components/editor/MarkdownEditor.tsx(1439,10): error TS17008: JSX element 'div' has no corresponding closing tag.
+src/components/editor/MarkdownEditor.tsx(1440,12): error TS17008: JSX element 'div' has no corresponding closing tag.
+src/components/editor/MarkdownEditor.tsx(1445,19): error TS2657: JSX expressions must have one parent element.
+src/components/editor/MarkdownEditor.tsx(1445,95): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1451,18): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/editor/MarkdownEditor.tsx(1452,17): error TS17002: Expected corresponding JSX closing tag for 'span'.
+src/components/editor/MarkdownEditor.tsx(1454,123): error TS1005: ':' expected.
+src/components/editor/MarkdownEditor.tsx(1454,165): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/editor/MarkdownEditor.tsx(1456,13): error TS1005: ')' expected.
+src/components/editor/MarkdownEditor.tsx(1458,16): error TS17008: JSX element 'button' has no corresponding closing tag.
+src/components/editor/MarkdownEditor.tsx(1458,117): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1476,44): error TS2657: JSX expressions must have one parent element.
+src/components/editor/MarkdownEditor.tsx(1476,174): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1476,175): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/editor/MarkdownEditor.tsx(1477,27): error TS17002: Expected corresponding JSX closing tag for 'span'.
+src/components/editor/MarkdownEditor.tsx(1479,23): error TS1005: '}' expected.
+src/components/editor/MarkdownEditor.tsx(1487,183): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(1488,25): error TS1005: '}' expected.
+src/components/editor/MarkdownEditor.tsx(1491,28): error TS17008: JSX element 'pre' has no corresponding closing tag.
+src/components/editor/MarkdownEditor.tsx(1491,192): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(1492,25): error TS1005: '}' expected.
+src/components/editor/MarkdownEditor.tsx(1496,19): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/editor/MarkdownEditor.tsx(1496,21): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/editor/MarkdownEditor.tsx(1499,165): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1500,16): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/editor/MarkdownEditor.tsx(1519,32): error TS1005: ':' expected.
+src/components/editor/MarkdownEditor.tsx(1519,50): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/editor/MarkdownEditor.tsx(1519,181): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1523,21): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/editor/MarkdownEditor.tsx(1528,9): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1529,7): error TS1005: ')' expected.
+src/components/editor/MarkdownEditor.tsx(1530,6): error TS1005: ':' expected.
+src/components/editor/MarkdownEditor.tsx(1531,3): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/editor/MarkdownEditor.tsx(1532,31): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1543,57): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/editor/MarkdownEditor.tsx(1546,14): error TS17008: JSX element 'button' has no corresponding closing tag.
+src/components/editor/MarkdownEditor.tsx(1546,111): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1581,5): error TS1109: Expression expected.
+src/components/editor/MarkdownEditor.tsx(1587,91): error TS17008: JSX element 'p' has no corresponding closing tag.
+src/components/editor/MarkdownEditor.tsx(1587,136): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1591,3): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/editor/MarkdownEditor.tsx(1594,5): error TS1109: Expression expected.
+src/components/editor/MarkdownEditor.tsx(1629,81): error TS1003: Identifier expected.
+src/components/editor/MarkdownEditor.tsx(1629,82): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1629,83): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(1646,38): error TS1003: Identifier expected.
+src/components/editor/MarkdownEditor.tsx(1646,90): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1646,110): error TS17002: Expected corresponding JSX closing tag for 'div'.
+src/components/editor/MarkdownEditor.tsx(1654,9): error TS2657: JSX expressions must have one parent element.
+src/components/editor/MarkdownEditor.tsx(1667,217): error TS1005: ')' expected.
+src/components/editor/MarkdownEditor.tsx(1667,222): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/editor/MarkdownEditor.tsx(1668,127): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1669,126): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1671,11): error TS17002: Expected corresponding JSX closing tag for 'button'.
+src/components/editor/MarkdownEditor.tsx(1672,8): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/editor/MarkdownEditor.tsx(1674,8): error TS17008: JSX element 'div' has no corresponding closing tag.
+src/components/editor/MarkdownEditor.tsx(1677,111): error TS1002: Unterminated string literal.
+src/components/editor/MarkdownEditor.tsx(1678,17): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1678,45): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1678,54): error TS1136: Property assignment expected.
+src/components/editor/MarkdownEditor.tsx(1678,57): error TS1005: ',' expected.
+src/components/editor/MarkdownEditor.tsx(1678,58): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1678,81): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/editor/MarkdownEditor.tsx(1678,94): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1684,65): error TS1003: Identifier expected.
+src/components/editor/MarkdownEditor.tsx(1684,185): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1686,11): error TS17002: Expected corresponding JSX closing tag for 'div'.
+src/components/editor/MarkdownEditor.tsx(1689,7): error TS1005: ')' expected.
+src/components/editor/MarkdownEditor.tsx(1696,132): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/editor/MarkdownEditor.tsx(1699,8): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/editor/MarkdownEditor.tsx(1718,4): error TS1005: '}' expected.
+src/components/editor/MarkdownEditor.tsx(1719,1): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/editor/MarkdownEditor.tsx(1722,1): error TS1005: '</' expected.
